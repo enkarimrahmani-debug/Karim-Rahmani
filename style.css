@@ -121,3 +121,72 @@ body{perspective:1400px}
   }
   .topbar .menu-toggle { position: relative; z-index: 10000 !important; }
 }
+
+
+/* Mobile content layout: readable sections and comfortable scrolling */
+#about, #skills, #projects {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #b89452 transparent;
+}
+#about > *, #skills > *, #projects > * {
+  width: 100%;
+  flex: 0 0 auto;
+}
+#about .about-grid, #skills .skill-grid, #projects .project-grid {
+  width: 100%;
+  align-content: start;
+}
+#about .story-card { flex: 0 0 auto; }
+@media (max-width: 650px) {
+  #about, #skills, #projects {
+    padding: 18px 14px 22px;
+    gap: 0;
+  }
+  #about .section-heading, #skills .section-heading, #projects .section-heading {
+    margin: 0 0 18px;
+    min-height: 38px;
+    flex-wrap: wrap;
+    row-gap: 5px;
+  }
+  #about .section-heading h2, #skills .section-heading h2, #projects .section-heading h2 {
+    white-space: normal;
+    line-height: 1.5;
+  }
+  #about .about-grid { grid-template-columns: 1fr; gap: 12px; }
+  #about .info-card {
+    min-height: 76px;
+    padding: 13px;
+    grid-template-columns: 38px minmax(0, 1fr);
+    column-gap: 12px;
+    row-gap: 3px;
+    border-radius: 12px;
+  }
+  #about .info-card h3 { font-size: 13px; line-height: 1.6; }
+  #about .info-card p { font-size: 10px; line-height: 1.9; }
+  #about .story-card { margin-top: 12px; padding: 15px; }
+  #about .story-card p { font-size: 10px; line-height: 2; }
+  #skills .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  #skills .skill {
+    min-height: 66px;
+    padding: 11px 9px;
+    gap: 8px;
+    min-width: 0;
+  }
+  #skills .skill > div { min-width: 0; }
+  #skills .skill b { font-size: 11px; overflow-wrap: anywhere; }
+  #skills .skill small { font-size: 9px; line-height: 1.6; }
+  #projects .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  #projects .project-card { min-width: 0; padding: 12px; border-radius: 12px; }
+  #projects .project-card h3 { font-size: 11px; line-height: 1.8; overflow-wrap: anywhere; }
+  #projects .project-card p { font-size: 9px; line-height: 1.8; }
+  #projects .project-state { font-size: 8px; line-height: 1.6; }
+}
+@media (max-width: 370px) {
+  #skills .skill-grid, #projects .project-grid { grid-template-columns: 1fr; }
+}
