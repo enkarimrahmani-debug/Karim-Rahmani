@@ -79,3 +79,45 @@ body{perspective:1400px}
   .views-container{z-index:1;}
   .app-footer{z-index:1;}
 }
+
+
+/* Mobile navigation: render the opened menu as a fixed overlay above all content */
+@media (max-width: 950px) {
+  .topbar { position: relative !important; z-index: 1000 !important; }
+  .topbar .nav {
+    position: fixed !important;
+    top: 96px !important;
+    left: 16px !important;
+    right: 16px !important;
+    width: auto !important;
+    max-height: calc(100dvh - 120px) !important;
+    overflow-y: auto !important;
+    display: none !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 10px !important;
+    background: #0d1b2d !important;
+    border: 1px solid #d5b36b88 !important;
+    border-radius: 14px !important;
+    box-shadow: 0 22px 55px #000e !important;
+    z-index: 9999 !important;
+  }
+  .topbar .nav.open {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  .topbar .nav .nav-link {
+    display: flex !important;
+    min-height: 46px !important;
+    width: 100% !important;
+    color: #edf2fa !important;
+    background: transparent !important;
+    justify-content: flex-start !important;
+  }
+  .topbar .nav .nav-link.active {
+    background: linear-gradient(145deg,#d7b875,#9b773b) !important;
+    color: #101b2a !important;
+  }
+  .topbar .menu-toggle { position: relative; z-index: 10000 !important; }
+}
