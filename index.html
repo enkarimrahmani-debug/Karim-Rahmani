@@ -1,181 +1,86 @@
-<!doctype html>
-<html lang="fa" dir="rtl">
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#070b14">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#0b1424" name="theme-color"/>
+<meta content="وب‌سایت شخصی عبدالکریم رحمانی؛ دانشجوی علوم کامپیوتر علاقه‌مند به Python، هوش مصنوعی و توسعه نرم‌افزار." name="description"/>
+<meta content="Abdul Karim Rahmani | Portfolio" property="og:title"/>
+<meta content="Computer Science Student | Python &amp; AI Learner" property="og:description"/>
 <title>عبدالکریم رحمانی | پورتفولیوی شخصی</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
 </head>
-<body>
+<body><div aria-hidden="true" class="bg-shapes"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="grid-overlay"></div></div><header class="topbar"><a class="brand" data-target="home" href="#home"><span class="brand-mark">AK</span><span><b data-i18n="name">عبدالکریم رحمانی</b><small data-i18n="role">دانشجوی علوم کامپیوتر</small></span></a><nav class="nav" id="mainNav"><button class="nav-link active" data-target="home" type="button"><i class="fa-solid fa-house"></i> <span data-i18n="navHome">خانه</span></button><button class="nav-link" data-target="about" type="button"><i class="fa-solid fa-user"></i> <span data-i18n="navAbout">درباره من</span></button><button class="nav-link" data-target="skills" type="button"><i class="fa-solid fa-laptop-code"></i> <span data-i18n="navSkills">مهارت‌ها</span></button><button class="nav-link" data-target="projects" type="button"><i class="fa-solid fa-rocket"></i> <span data-i18n="navProjects">پروژه‌ها</span></button><button class="nav-link" data-target="resume" type="button"><i class="fa-solid fa-file-pdf"></i> <span data-i18n="navResume">رزومه</span></button><button class="nav-link" data-target="contact" type="button"><i class="fa-solid fa-envelope"></i> <span data-i18n="navContact">ارتباط</span></button></nav><div class="top-actions"><select aria-label="Language" class="lang-select" id="language"><option value="fa">فارسی</option><option value="ps">پښتو</option><option value="en">English</option><option value="tr">Türkçe</option><option value="ar">العربية</option></select><button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" id="menuToggle" type="button"><i class="fa-solid fa-bars"></i></button></div></header>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
 
-<div class="bg-shapes">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-    <div class="grid-overlay"></div>
+<main class="views-container">
+<section class="view active" id="home">
+<div class="hero-copy">
+<span class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">در حال یادگیری و ساختن</span></span>
+<p class="overline">ABDUL KARIM RAHMANI</p>
+<h1 data-i18n="heroTitle">یادگیری با هدف،<br/><em>ساختن با کد.</em></h1>
+<p class="hero-description" data-i18n="heroText">دانشجوی علوم کامپیوتر در دانشگاه غالب هرات، علاقه‌مند به برنامه‌نویسی Python، هوش مصنوعی، توسعه نرم‌افزار و مدیریت دیتابیس. مهارت‌هایم را از راه تمرین و پروژه‌های آموزشی تقویت می‌کنم.</p>
+<div class="hero-actions">
+<a class="button primary" data-target="projects" href="#projects"><span data-i18n="seeProjects">مشاهده پروژه‌ها</span><i class="fa-solid fa-arrow-left"></i></a>
+<a class="button secondary" data-target="contact" href="#contact"><i class="fa-regular fa-envelope"></i><span data-i18n="contactMe">ارتباط با من</span></a>
 </div>
-
-<main class="app-container">
-    <header class="topbar glass">
-        <a class="identity" href="#" data-target="home">
-            <div class="seal-wrap"><span class="seal">AK</span><div class="seal-ring"></div></div>
-            <div class="identity-text">
-                <b data-i18n="name">عبدالکریم رحمانی</b>
-                <small data-i18n="role">دانشجوی کمپیوتر ساینس</small>
-            </div>
-        </a>
-        
-        <nav class="nav" id="mainNav">
-            <button class="nav-link active" data-target="home"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">خانه</span></button>
-            <button class="nav-link" data-target="about"><i class="fa-solid fa-user-astronaut"></i> <span data-i18n="nav_about">درباره من</span></button>
-            <button class="nav-link" data-target="skills"><i class="fa-solid fa-laptop-code"></i> <span data-i18n="nav_skills">مهارت‌ها</span></button>
-            <button class="nav-link" data-target="projects"><i class="fa-solid fa-rocket"></i> <span data-i18n="nav_projects">پروژه‌ها</span></button>
-            <button class="nav-link" data-target="contact"><i class="fa-solid fa-envelope"></i> <span data-i18n="nav_contact">ارتباط</span></button>
-        </nav>
-
-        <div class="top-actions">
-            <select class="lang-select" id="language">
-                <option value="fa">فارسی</option>
-                <option value="ps">پښتو</option>
-                <option value="en">English</option>
-                <option value="tr">Türkçe</option>
-                <option value="ar">العربية</option>
-            </select>
-            <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
-        </div>
-    </header>
-
-    <div class="views-container">
-        <!-- صفحه خانه -->
-        <section class="view active" id="home">
-            <div class="hero-copy">
-                <div class="status-badge"><span class="pulse-dot"></span><span data-i18n="welcome">آماده یادگیری و همکاری</span></div>
-                <h1><span data-i18n="hero_line1">با اشتیاق یاد می‌گیرم،</span><br><span class="gold-glow" data-i18n="hero_line2">با کد می‌سازم.</span></h1>
-                <p class="lead" data-i18n="hero_desc">من عبدالکریم رحمانی هستم؛ دانشجوی کمپیوتر ساینس در پوهنتون غالب هرات. عاشق یادگیری هوش مصنوعی، توسعه وب و ساخت مدل‌های هوشمند.</p>
-                <div class="hero-buttons">
-                    <button class="btn btn-primary" data-target="about"><span data-i18n="about_btn">درباره من</span> <i class="fa-solid fa-arrow-left"></i></button>
-                    <button class="btn btn-outline" data-target="contact"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="contact_btn">ارتباط با من</span></button>
-                </div>
-                <div class="stats-grid">
-                    <div class="stat-item"><b>03</b><span data-i18n="semester">سمستر تحصیلی</span></div>
-                    <div class="stat-item"><b>06</b><span data-i18n="skills_count">مهارت فنی</span></div>
-                    <div class="stat-item"><b>01</b><span data-i18n="projects_count">پروژه فعال</span></div>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="visual-ring ring-1"></div>
-                <div class="visual-ring ring-2"></div>
-                <div class="portrait-container">
-                    <img src="assets/profile.JPG" alt="Abdul Karim Rahmani" class="profile-img">
-                    <div class="scan-line"></div>
-                </div>
-                <div class="floating-badge badge-1"><i class="fa-solid fa-brain"></i> <span>AI</span></div>
-                <div class="floating-badge badge-2"><i class="fa-solid fa-code"></i> <span>Web</span></div>
-            </div>
-        </section>
-
-        <!-- صفحه درباره من -->
-        <section class="view" id="about">
-            <div class="section-header"><h2 data-i18n="about_title">درباره <span class="gold-glow">من</span></h2><div class="header-line"></div></div>
-            <div class="about-grid">
-                <div class="about-card glass">
-                    <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-                    <h3 data-i18n="education_title">تحصیلات</h3>
-                    <p data-i18n="education_text">دانشجوی کمپیوتر ساینس در پوهنتون غالب هرات (سمستر سوم).</p>
-                </div>
-                <div class="about-card glass">
-                    <div class="card-icon"><i class="fa-solid fa-heart"></i></div>
-                    <h3 data-i18n="hobbies_title">سرگرمی‌ها</h3>
-                    <p data-i18n="hobbies_text">فوتبال و کرکت، کدنویسی و مطالعه مقالات علمی.</p>
-                </div>
-                <div class="about-card glass">
-                    <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
-                    <h3 data-i18n="goals_title">اهداف</h3>
-                    <p data-i18n="goals_text">تبدیل شدن به متخصص هوش مصنوعی و ساخت مدل‌های کاربردی.</p>
-                </div>
-            </div>
-            <div class="about-story glass">
-                <h3 data-i18n="story_title">داستان من</h3>
-                <p data-i18n="story_text">سلام! من عبدالکریم رحمانی هستم؛ دانشجوی کمپیوتر ساینس در پوهنتون غالب هرات. من عاشق دنیای تکنولوژی هستم و دوست دارم هر روز چیزهای تازه یاد بگیرم. برای من کدنویسی فقط نوشتن چند خط دستور نیست؛ راهی است برای اینکه بتوانم مشکلات را حل کنم و ایده‌های ذهنم را به یک برنامه یا وب‌سایت واقعی تبدیل کنم. در حال حاضر بیشتر روی یادگیری هوش مصنوعی و توسعه وب تمرکز کرده‌ام و در اوقات فراغت هم فوتبال و کرکت بازی می‌کنم.</p>
-            </div>
-        </section>
-
-        <!-- صفحه مهارت‌ها -->
-        <section class="view" id="skills">
-            <div class="section-header"><h2 data-i18n="skills_title">مهارت‌های <span class="gold-glow">من</span></h2><div class="header-line"></div></div>
-            <div class="skills-container">
-                <div class="skill-card glass">
-                    <div class="skill-info"><i class="fa-brands fa-html5 html-icon"></i><h4>HTML5</h4><span>90%</span></div>
-                    <div class="progress-bar"><div class="progress" style="width:90%"></div></div>
-                </div>
-                <div class="skill-card glass">
-                    <div class="skill-info"><i class="fa-brands fa-css3-alt css-icon"></i><h4>CSS3</h4><span>85%</span></div>
-                    <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
-                </div>
-                <div class="skill-card glass">
-                    <div class="skill-info"><i class="fa-brands fa-js js-icon"></i><h4>JavaScript</h4><span>75%</span></div>
-                    <div class="progress-bar"><div class="progress" style="width:75%"></div></div>
-                </div>
-                <div class="skill-card glass">
-                    <div class="skill-info"><i class="fa-solid fa-c cpp-icon"></i><h4>C++</h4><span>80%</span></div>
-                    <div class="progress-bar"><div class="progress" style="width:80%"></div></div>
-                </div>
-                <div class="skill-card glass">
-                    <div class="skill-info"><i class="fa-brands fa-python py-icon"></i><h4>Python</h4><span>85%</span></div>
-                    <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
-                </div>
-                <div class="skill-card glass">
-                    <div class="skill-info"><i class="fa-brands fa-linux linux-icon"></i><h4>Linux</h4><span>70%</span></div>
-                    <div class="progress-bar"><div class="progress" style="width:70%"></div></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- صفحه پروژه‌ها -->
-        <section class="view" id="projects">
-            <div class="section-header"><h2 data-i18n="projects_title">پروژه‌های <span class="gold-glow">من</span></h2><div class="header-line"></div></div>
-            <div class="project-showcase glass">
-                <div class="project-image-area"><div class="project-placeholder"><i class="fa-solid fa-robot"></i></div></div>
-                <div class="project-details">
-                    <h3 data-i18n="project_1_title">سیستم آموزشی هوش مصنوعی</h3>
-                    <p data-i18n="project_1_desc">یک پروژه برای یادگیری و شبیه‌سازی مفاهیم اولیه هوش مصنوعی و الگوریتم‌های یادگیری ماشین. این پروژه به صورت متن‌باز در گیت‌هاب من قرار دارد.</p>
-                    <a href="https://github.com/enkarimrahmani-debug" target="_blank" class="btn btn-primary"><i class="fa-brands fa-github"></i> <span data-i18n="view_github">مشاهده در گیت‌هاب</span></a>
-                </div>
-            </div>
-        </section>
-
-        <!-- صفحه ارتباط (طراحی جدید: فقط آیکون، بدون خط و متن، با فاصله زیاد) -->
-        <section class="view" id="contact">
-            <div class="section-header"><h2 data-i18n="contact_title">در <span class="gold-glow">ارتباط</span> باشیم</h2><div class="header-line"></div></div>
-            
-            <div class="social-links-container">
-                <a href="https://github.com/enkarimrahmani-debug" target="_blank" class="social-icon github" title="GitHub">
-                    <i class="fa-brands fa-github"></i>
-                </a>
-                <a href="https://t.me/Rahmani_3" target="_blank" class="social-icon telegram" title="Telegram">
-                    <i class="fa-brands fa-telegram"></i>
-                </a>
-                <a href="https://wa.me/93708930136" target="_blank" class="social-icon whatsapp" title="WhatsApp">
-                    <i class="fa-brands fa-whatsapp"></i>
-                </a>
-                <a href="https://instagram.com/karim.rahmani.dev" target="_blank" class="social-icon instagram" title="Instagram">
-                    <i class="fa-brands fa-instagram"></i>
-                </a>
-            </div>
-        </section>
-    </div>
-
-    <footer class="footer glass">
-        <div>© <span id="year"></span> <span data-i18n="name">عبدالکریم رحمانی</span></div>
-        <div class="footer-center"><span class="pulse-dot"></span> <span data-i18n="footer_motto">با اشتیاق به یادگیری و ساختن</span></div>
-        <div class="footer-right" id="pageIndicator">01 <span class="line"></span> 05</div>
-    </footer>
+<div class="quick-facts"><div><b>03</b><span data-i18n="semester">سمستر سوم</span></div><div><b>Python</b><span data-i18n="mainFocus">تمرکز اصلی یادگیری</span></div><div><b>5</b><span data-i18n="siteLanguages">زبان وب‌سایت</span></div></div>
+</div>
+<div class="hero-photo-wrap">
+<div class="photo-outline"></div><img alt="Portrait of Abdul Karim Rahmani" class="hero-photo" src="assets/profile.webp"/>
+<span class="float-tag tag-ai"><i class="fa-solid fa-brain"></i> AI</span><span class="float-tag tag-python"><i class="fa-brands fa-python"></i> Python</span>
+</div>
+</section>
+<section class="view" id="about">
+<div class="section-heading"><span>01 / ABOUT</span><h2 data-i18n="aboutTitle">درباره من</h2><p data-i18n="aboutIntro">مسیر تحصیلی و علاقه‌مندی‌های فنی من</p></div>
+<div class="about-grid">
+<article class="info-card"><div class="icon-box"><i class="fa-solid fa-graduation-cap"></i></div><h3 data-i18n="education">تحصیلات</h3><p data-i18n="educationText">دانشجوی رشته علوم کامپیوتر در دانشگاه غالب هرات، سمستر سوم.</p></article>
+<article class="info-card"><div class="icon-box"><i class="fa-solid fa-code"></i></div><h3 data-i18n="interests">زمینه‌های علاقه</h3><p data-i18n="interestsText">Python، هوش مصنوعی، توسعه وب، توسعه نرم‌افزار و مدیریت دیتابیس.</p></article>
+<article class="info-card"><div class="icon-box"><i class="fa-solid fa-bullseye"></i></div><h3 data-i18n="goal">هدف</h3><p data-i18n="goalText">یادگیری عمیق مفاهیم علوم کامپیوتر و ساخت راهکارهای نرم‌افزاری کاربردی.</p></article>
+</div>
+<div class="story-card"><span class="story-label" data-i18n="profile">معرفی حرفه‌ای</span><p data-i18n="profileText">من عبدالکریم رحمانی، دانشجوی علوم کامپیوتر در دانشگاه غالب هرات هستم. به برنامه‌نویسی Python، هوش مصنوعی و توسعه نرم‌افزار علاقه دارم. در حال حاضر مهارت‌های فنی خود را از طریق یادگیری منظم، تمرین‌های عملی و پروژه‌های آموزشی تقویت می‌کنم و تلاش دارم ایده‌ها را به راهکارهای کاربردی تبدیل کنم.</p></div>
+</section>
+<section class="view" id="skills">
+<div class="section-heading"><span>02 / SKILLS</span><h2 data-i18n="skillsTitle">مهارت‌ها و ابزارها</h2><p data-i18n="skillsIntro">زمینه‌هایی که روی یادگیری و تمرین آن‌ها کار می‌کنم</p></div>
+<div class="skill-grid">
+<div class="skill"><i class="fa-brands fa-python"></i><div><b>Python</b><small data-i18n="learning">در حال یادگیری و تمرین</small></div></div>
+<div class="skill"><i class="fa-brands fa-html5"></i><div><b>HTML5</b><small data-i18n="learning">در حال یادگیری و تمرین</small></div></div>
+<div class="skill"><i class="fa-brands fa-css3-alt"></i><div><b>CSS3</b><small data-i18n="learning">در حال یادگیری و تمرین</small></div></div>
+<div class="skill"><i class="fa-brands fa-js"></i><div><b>JavaScript</b><small data-i18n="learning">در حال یادگیری و تمرین</small></div></div>
+<div class="skill"><i class="fa-solid fa-database"></i><div><b>Database</b><small data-i18n="learning">در حال یادگیری و تمرین</small></div></div>
+<div class="skill"><i class="fa-solid fa-brain"></i><div><b>Artificial Intelligence</b><small data-i18n="learning">در حال یادگیری و تمرین</small></div></div>
+<div class="skill"><i class="fa-solid fa-code"></i><div><b>C++</b><small data-i18n="learning">در حال یادگیری و تمرین</small></div></div>
+<div class="skill"><i class="fa-brands fa-linux"></i><div><b>Linux</b><small data-i18n="learning">در حال یادگیری و تمرین</small></div></div>
+</div>
+</section>
+<section class="view" id="projects">
+<div class="section-heading"><span>03 / PROJECTS</span><h2 data-i18n="projectsTitle">پروژه‌ها</h2><p data-i18n="projectsIntro">نمونه‌هایی از کارهای عملی و مسیر یادگیری من</p></div>
+<div class="project-grid">
+<article class="project-card featured"><div class="project-icon"><i class="fa-solid fa-globe"></i></div><span class="project-state" data-i18n="personalSite">وب‌سایت شخصی</span><h3 data-i18n="p1">پورتفولیوی شخصی</h3><p data-i18n="p1d">وب‌سایت معرفی شخصی برای نمایش مسیر تحصیلی، مهارت‌ها و پروژه‌ها.</p><a class="text-link" href="https://github.com/enkarimrahmani-debug" rel="noopener noreferrer" target="_blank"><span data-i18n="githubProfile">پروفایل GitHub</span> <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+<article class="project-card"><div class="project-icon"><i class="fa-solid fa-brain"></i></div><span class="project-state" data-i18n="practice">در حال یادگیری و تمرین</span><h3 data-i18n="p2">پروژه آموزشی هوش مصنوعی</h3><p data-i18n="p2d">تمرین مفاهیم پایه هوش مصنوعی و آشنایی با الگوریتم‌های مرتبط.</p></article>
+<article class="project-card"><div class="project-icon"><i class="fa-brands fa-telegram"></i></div><span class="project-state" data-i18n="practice">در حال یادگیری و تمرین</span><h3 data-i18n="p3">ربات تلگرام</h3><p data-i18n="p3d">یادگیری ساخت ربات و آشنایی با تعامل برنامه‌ها از طریق API.</p></article>
+<article class="project-card"><div class="project-icon"><i class="fa-solid fa-database"></i></div><span class="project-state" data-i18n="practice">در حال یادگیری و تمرین</span><h3 data-i18n="p4">مدیریت دیتابیس</h3><p data-i18n="p4d">تمرین مفاهیم ذخیره‌سازی، سازمان‌دهی و مدیریت اطلاعات.</p></article>
+<article class="project-card"><div class="project-icon"><i class="fa-solid fa-user-check"></i></div><span class="project-state" data-i18n="practice">در حال یادگیری و تمرین</span><h3 data-i18n="p5">تشخیص چهره</h3><p data-i18n="p5d">آشنایی آموزشی با مفاهیم پردازش تصویر و تشخیص چهره.</p></article>
+<article class="project-card"><div class="project-icon"><i class="fa-solid fa-diagram-project"></i></div><span class="project-state" data-i18n="practice">در حال یادگیری و تمرین</span><h3 data-i18n="p6">پروژه منطق</h3><p data-i18n="p6d">تمرین تفکر منطقی و حل مسئله در برنامه‌نویسی.</p></article>
+<article class="project-card"><div class="project-icon"><i class="fa-solid fa-calendar-check"></i></div><span class="project-state" data-i18n="practice">در حال یادگیری و تمرین</span><h3 data-i18n="p7">سیستم مدیریت و سازمان‌دهی درس‌ها</h3><p data-i18n="p7d">ایده‌ای برای دسته‌بندی درس‌ها، تنظیم برنامه آموزشی و پیگیری روند یادگیری.</p></article>
+</div>
+</section>
+<section class="view" id="resume">
+<div class="resume-card"><div><span class="section-kicker">04 / CURRICULUM VITAE</span><h2 data-i18n="resumeTitle">رزومه حرفه‌ای</h2><p data-i18n="resumeText">نسخه انگلیسی رزومه من برای مشاهده و دریافت آماده است.</p></div><a class="button primary" download="" href="resume.pdf"><i class="fa-solid fa-file-pdf"></i><span data-i18n="downloadCV">دانلود رزومه PDF</span></a></div>
+</section>
+<section class="view" id="contact"><div class="section-header"><h2 data-i18n="contactTitle">با من در <span class="gold-glow">ارتباط</span> باشید</h2><div class="header-line"></div></div><div class="social-links-container">
+<a aria-label="Email" class="social-icon email" href="mailto:en.karim.rahmani@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+<a aria-label="GitHub" class="social-icon github" href="https://github.com/enkarimrahmani-debug" rel="noopener noreferrer" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+<a aria-label="Telegram" class="social-icon telegram" href="https://t.me/Rahmani_3" rel="noopener noreferrer" target="_blank" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+<a aria-label="WhatsApp" class="social-icon whatsapp" href="https://wa.me/93708930136" rel="noopener noreferrer" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<a aria-label="Instagram" class="social-icon instagram" href="https://instagram.com/karim.rahmani.dev" rel="noopener noreferrer" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+</div></section>
 </main>
+
 <script src="script.js"></script>
-</body>
-</html>
+<footer class="app-footer"><span>© <span id="year"></span> Abdul Karim Rahmani</span><span class="footer-center" data-i18n="footer">با اشتیاق به یادگیری و ساختن</span><span class="footer-right" id="pageIndicator">01 <i></i> 06</span></footer></body></html>

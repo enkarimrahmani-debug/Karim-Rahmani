@@ -1,113 +1,30 @@
 const translations = {
-    fa: {
-        dir: "rtl", name: "عبدالکریم رحمانی", role: "دانشجوی کمپیوتر ساینس",
-        nav_home: "خانه", nav_about: "درباره من", nav_skills: "مهارت‌ها", nav_projects: "پروژه‌ها", nav_contact: "ارتباط",
-        welcome: "آماده یادگیری و همکاری", hero_line1: "با اشتیاق یاد می‌گیرم،", hero_line2: "با کد می‌سازم.",
-        hero_desc: "من عبدالکریم رحمانی هستم؛ دانشجوی کمپیوتر ساینس در پوهنتون غالب هرات. عاشق یادگیری هوش مصنوعی، توسعه وب و ساخت مدل‌های هوشمند.",
-        about_btn: "درباره من", contact_btn: "ارتباط با من", semester: "سمستر تحصیلی", skills_count: "مهارت فنی", projects_count: "پروژه فعال",
-        about_title: "درباره", education_title: "تحصیلات", education_text: "دانشجوی کمپیوتر ساینس در پوهنتون غالب هرات (سمستر سوم).",
-        hobbies_title: "سرگرمی‌ها", hobbies_text: "فوتبال و کرکت، کدنویسی و مطالعه مقالات علمی.",
-        goals_title: "اهداف", goals_text: "تبدیل شدن به متخصص هوش مصنوعی و ساخت مدل‌های کاربردی.",
-        story_title: "داستان من", 
-        story_text: "سلام! من عبدالکریم رحمانی هستم؛ دانشجوی کمپیوتر ساینس در پوهنتون غالب هرات. من عاشق دنیای تکنولوژی هستم و دوست دارم هر روز چیزهای تازه یاد بگیرم. برای من کدنویسی فقط نوشتن چند خط دستور نیست؛ راهی است برای اینکه بتوانم مشکلات را حل کنم و ایده‌های ذهنم را به یک برنامه یا وب‌سایت واقعی تبدیل کنم. در حال حاضر بیشتر روی یادگیری هوش مصنوعی و توسعه وب تمرکز کرده‌ام و در اوقات فراغت هم فوتبال و کرکت بازی می‌کنم.",
-        skills_title: "مهارت‌های", projects_title: "پروژه‌های",
-        project_1_title: "سیستم آموزشی هوش مصنوعی", project_1_desc: "یک پروژه برای یادگیری و شبیه‌سازی مفاهیم اولیه هوش مصنوعی و الگوریتم‌های یادگیری ماشین. این پروژه به صورت متن‌باز در گیت‌هاب من قرار دارد.",
-        view_github: "مشاهده در گیت‌هاب", contact_title: "در", send_msg: "ارسال پیام", footer_motto: "با اشتیاق به یادگیری و ساختن"
-    },
-    ps: {
-        dir: "rtl", name: "عبدالکریم رحماني", role: "د کمپیوټر ساینس محصل",
-        nav_home: "کور", nav_about: "زما په اړه", nav_skills: "مهارتونه", nav_projects: "پروژې", nav_contact: "اړیکه",
-        welcome: "د زده کړې او همکارۍ لپاره چمتو", hero_line1: "په مینه زده کړه کوم،", hero_line2: "په کوډ جوړونه کوم.",
-        hero_desc: "زه عبدالکریم رحماني یم؛ د هرات غالب پوهنتون د کمپیوټر ساینس محصل یم. د مصنوعي ځیرکتیا، وېب جوړونې او هوښیارو ماډلونو سره مینه لرم.",
-        about_btn: "زما په اړه", contact_btn: "اړیکه راسره", semester: "تحصیلي سمستر", skills_count: "تخنیکي مهارتونه", projects_count: "فعاله پروژه",
-        about_title: "زما په اړه", education_title: "زده کړې", education_text: "د هرات غالب پوهنتون د کمپیوټر ساینس محصل (درېیم سمستر).",
-        hobbies_title: "شوقونه", hobbies_text: "فوټبال او کرکټ، کوډ لیکل او علمي مقالو لوستل.",
-        goals_title: "موخې", goals_text: "د مصنوعي ځیرکتیا متخصص کیدل او ګټور ماډلونه جوړول.",
-        story_title: "زما کیسه", 
-        story_text: "سلام! زه عبدالکریم رحماني یم؛ د هرات غالب پوهنتون د کمپیوټر ساینس محصل یم. زه د ټکنالوژۍ نړۍ سره مینه لرم او غواړم هره ورځ نوي شیان زده کړم. زما لپاره کوډ لیکل یوازې د لارښوونو لیکل نه دي؛ دا د ستونزو حل کولو او زما د ذهن نظریو په ریښتیني پروګرام یا وېب پاڼه بدلولو لاره ده. اوس مهال زه د مصنوعي ځیرکتیا او وېب پراختیا زده کړې ته ډیره پاملرنه کوم او په خپل وخت کې فوټبال او کرکټ هم کوم.",
-        skills_title: "زما مهارتونه", projects_title: "زما پروژې",
-        project_1_title: "د مصنوعي ځیرکتیا زده کړې سیسټم", project_1_desc: "د مصنوعي ځیرکتیا بنسټیزو مفاهیمو او د ماشین زده کړې الګوریتمونو زده کړې لپاره یوه پروژه. دا پروژه زما په ګیټ هاب کې ده.",
-        view_github: "په ګیټ هاب کې وګورئ", contact_title: "اړیکه", send_msg: "پیغام راولېږئ", footer_motto: "په مینه زده کړه او جوړونه"
-    },
-    en: {
-        dir: "ltr", name: "Abdul Karim Rahmani", role: "Computer Science Student",
-        nav_home: "Home", nav_about: "About", nav_skills: "Skills", nav_projects: "Projects", nav_contact: "Contact",
-        welcome: "Ready to learn and collaborate", hero_line1: "Learning with passion,", hero_line2: "building with code.",
-        hero_desc: "I am Abdul Karim Rahmani, a Computer Science student at Ghalib University in Herat. I love learning AI, web development, and building smart models.",
-        about_btn: "About Me", contact_btn: "Contact Me", semester: "Semester", skills_count: "Tech Skills", projects_count: "Active Project",
-        about_title: "About", education_title: "Education", education_text: "Computer Science student at Ghalib University in Herat (3rd semester).",
-        hobbies_title: "Hobbies", hobbies_text: "Football and cricket, coding, and reading scientific articles.",
-        goals_title: "Goals", goals_text: "To become an AI expert and build practical models.",
-        story_title: "My Story", 
-        story_text: "Hello! I am Abdul Karim Rahmani, a Computer Science student at Ghalib University in Herat. I love the world of technology and want to learn something new every day. For me, coding is not just writing a few lines of commands; it's a way to solve problems and turn the ideas in my mind into a real program or website. I am currently focusing on learning AI and web development, and in my free time, I play football and cricket.",
-        skills_title: "My Skills", projects_title: "My Projects",
-        project_1_title: "AI Educational System", project_1_desc: "A project to learn and simulate basic AI concepts and machine learning algorithms. This project is open-source on my GitHub.",
-        view_github: "View on GitHub", contact_title: "Contact", send_msg: "Send Message", footer_motto: "Passionate about learning and building"
-    },
-    tr: {
-        dir: "ltr", name: "Abdul Karim Rahmani", role: "Bilgisayar Bilimleri Öğrencisi",
-        nav_home: "Ana Sayfa", nav_about: "Hakkımda", nav_skills: "Beceriler", nav_projects: "Projeler", nav_contact: "İletişim",
-        welcome: "Öğrenmeye ve işbirliğine hazır", hero_line1: "Tutkuyla öğreniyor,", hero_line2: "kodla inşa ediyorum.",
-        hero_desc: "Ben Abdul Karim Rahmani, Herat'taki Ghalib Üniversitesi'nde Bilgisayar Bilimleri öğrencisiyim. Yapay zeka, web geliştirme ve akıllı modeller oluşturmayı seviyorum.",
-        about_btn: "Hakkımda", contact_btn: "Bana Ulaşın", semester: "Dönem", skills_count: "Teknik Beceriler", projects_count: "Aktif Proje",
-        about_title: "Hakkımda", education_title: "Eğitim", education_text: "Herat Ghalib Üniversitesi'nde Bilgisayar Bilimleri öğrencisi (3. dönem).",
-        hobbies_title: "Hobiler", hobbies_text: "Futbol ve kriket, kodlama ve bilimsel makaleler okuma.",
-        goals_title: "Hedefler", goals_text: "Yapay zeka uzmanı olmak ve pratik modeller geliştirmek.",
-        story_title: "Hikayem", 
-        story_text: "Merhaba! Ben Abdul Karim Rahmani, Herat'taki Ghalib Üniversitesi'nde Bilgisayar Bilimleri öğrencisiyim. Teknoloji dünyasına aşığım ve her gün yeni bir şeyler öğrenmeyi seviyorum. Benim için kodlama sadece birkaç satır komut yazmak değil; sorunları çözmenin ve aklımdaki fikirleri gerçek bir programa veya web sitesine dönüştürmenin bir yoludur. Şu anda yapay zeka ve web geliştirme öğrenmeye odaklanmış durumdayım ve boş zamanlarımda futbol ve kriket oynuyorum.",
-        skills_title: "Becerilerim", projects_title: "Projelerim",
-        project_1_title: "Yapay Zeka Eğitim Sistemi", project_1_desc: "Temel yapay zeka kavramlarını ve makine öğrenimi algoritmalarını öğrenmek için bir proje. Bu proje GitHub'ımda açık kaynak olarak bulunmaktadır.",
-        view_github: "GitHub'da Görüntüle", contact_title: "İletişim", send_msg: "Mesaj Gönder", footer_motto: "Öğrenmeye ve inşa etmeye tutkuyla bağlı"
-    },
-    ar: {
-        dir: "rtl", name: "عبد الكريم رحماني", role: "طالب علوم الحاسوب",
-        nav_home: "الرئيسية", nav_about: "من أنا", nav_skills: "المهارات", nav_projects: "المشاريع", nav_contact: "التواصل",
-        welcome: "مستعد للتعلم والتعاون", hero_line1: "أتعلم بشغف،", hero_line2: "وأبني بالبرمجة.",
-        hero_desc: "أنا عبد الكريم رحماني، طالب علوم الحاسوب في جامعة غالب في هرات. أحب تعلم الذكاء الاصطناعي وتطوير الويب وبناء نماذج ذكية.",
-        about_btn: "من أنا", contact_btn: "تواصل معي", semester: "الفصل الدراسي", skills_count: "مهارات تقنية", projects_count: "مشروع نشط",
-        about_title: "من أنا", education_title: "التعليم", education_text: "طالب علوم الحاسوب في جامعة غالب في هرات (الفصل الثالث).",
-        hobbies_title: "الهوايات", hobbies_text: "كرة القدم والكريكيت، البرمجة وقراءة المقالات العلمية.",
-        goals_title: "الأهداف", goals_text: "أن أصبح خبيراً في الذكاء الاصطناعي وبناء نماذج عملية.",
-        story_title: "قصتي", 
-        story_text: "مرحباً! أنا عبد الكريم رحماني، طالب علوم الحاسوب في جامعة غالب في هرات. أنا أعشق عالم التكنولوجيا وأحب تعلم أشياء جديدة كل يوم. بالنسبة لي، البرمجة ليست مجرد كتابة بضعة أسطر من الأوامر؛ بل هي وسيلة لحل المشكلات وتحويل الأفكار في ذهني إلى برنامج أو موقع ويب حقيقي. أركز حالياً على تعلم الذكاء الاصطناعي وتطوير الويب، وفي أوقات فراغي ألعب كرة القدم والكريكيت.",
-        skills_title: "مهاراتي", projects_title: "مشاريعي",
-        project_1_title: "نظام تعليمي للذكاء الاصطناعي", project_1_desc: "مشروع لتعلم ومحاكاة مفاهيم الذكاء الاصطناعي الأساسية وخوارزميات التعلم الآلي. هذا المشروع مفتوح المصدر على GitHub الخاص بي.",
-        view_github: "عرض على GitHub", contact_title: "تواصل", send_msg: "إرسال رسالة", footer_motto: "شغوف بالتعلم والبناء"
-    }
+fa:{dir:"rtl",name:"عبدالکریم رحمانی",role:"دانشجوی علوم کامپیوتر",navHome:"خانه",navAbout:"درباره من",navSkills:"مهارت‌ها",navProjects:"پروژه‌ها",navResume:"رزومه",navContact:"ارتباط",eyebrow:"در حال یادگیری و ساختن",heroTitle:"یادگیری با هدف،<br><em>ساختن با کد.</em>",heroText:"دانشجوی علوم کامپیوتر در دانشگاه غالب هرات، علاقه‌مند به برنامه‌نویسی Python، هوش مصنوعی، توسعه نرم‌افزار و مدیریت دیتابیس. مهارت‌هایم را از راه تمرین و پروژه‌های آموزشی تقویت می‌کنم.",seeProjects:"مشاهده پروژه‌ها",contactMe:"ارتباط با من",semester:"سمستر سوم",mainFocus:"تمرکز اصلی یادگیری",siteLanguages:"زبان وب‌سایت",aboutTitle:"درباره من",aboutIntro:"مسیر تحصیلی و علاقه‌مندی‌های فنی من",education:"تحصیلات",educationText:"دانشجوی رشته علوم کامپیوتر در دانشگاه غالب هرات، سمستر سوم.",interests:"زمینه‌های علاقه",interestsText:"Python، هوش مصنوعی، توسعه وب، توسعه نرم‌افزار و مدیریت دیتابیس.",goal:"هدف",goalText:"یادگیری عمیق مفاهیم علوم کامپیوتر و ساخت راهکارهای نرم‌افزاری کاربردی.",profile:"معرفی حرفه‌ای",profileText:"من عبدالکریم رحمانی، دانشجوی علوم کامپیوتر در دانشگاه غالب هرات هستم. به برنامه‌نویسی Python، هوش مصنوعی و توسعه نرم‌افزار علاقه دارم. در حال حاضر مهارت‌های فنی خود را از طریق یادگیری منظم، تمرین‌های عملی و پروژه‌های آموزشی تقویت می‌کنم و تلاش دارم ایده‌ها را به راهکارهای کاربردی تبدیل کنم.",skillsTitle:"مهارت‌ها و ابزارها",skillsIntro:"زمینه‌هایی که روی یادگیری و تمرین آن‌ها کار می‌کنم",learning:"در حال یادگیری و تمرین",projectsTitle:"پروژه‌ها",projectsIntro:"نمونه‌هایی از کارهای عملی و مسیر یادگیری من",personalSite:"وب‌سایت شخصی",practice:"در حال یادگیری و تمرین",p1:"پورتفولیوی شخصی",p1d:"وب‌سایت معرفی شخصی برای نمایش مسیر تحصیلی، مهارت‌ها و پروژه‌ها.",githubProfile:"پروفایل GitHub",p2:"پروژه آموزشی هوش مصنوعی",p2d:"تمرین مفاهیم پایه هوش مصنوعی و آشنایی با الگوریتم‌های مرتبط.",p3:"ربات تلگرام",p3d:"یادگیری ساخت ربات و آشنایی با تعامل برنامه‌ها از طریق API.",p4:"مدیریت دیتابیس",p4d:"تمرین مفاهیم ذخیره‌سازی، سازمان‌دهی و مدیریت اطلاعات.",p5:"تشخیص چهره",p5d:"آشنایی آموزشی با مفاهیم پردازش تصویر و تشخیص چهره.",p6:"پروژه منطق",p6d:"تمرین تفکر منطقی و حل مسئله در برنامه‌نویسی.",p7:"سیستم مدیریت و سازمان‌دهی درس‌ها",p7d:"ایده‌ای برای دسته‌بندی درس‌ها، تنظیم برنامه آموزشی و پیگیری روند یادگیری.",resumeTitle:"رزومه حرفه‌ای",resumeText:"نسخه انگلیسی رزومه من برای مشاهده و دریافت آماده است.",downloadCV:"دانلود رزومه PDF",contactTitle:"با من در ارتباط باشید",contactIntro:"برای ارتباط و دنبال‌کردن فعالیت‌هایم از راه‌های زیر استفاده کنید.",sendMessage:"ارسال پیام",footer:"با اشتیاق به یادگیری و ساختن"},
+en:{dir:"ltr",name:"Abdul Karim Rahmani",role:"Computer Science Student",navHome:"Home",navAbout:"About",navSkills:"Skills",navProjects:"Projects",navResume:"Resume",navContact:"Contact",eyebrow:"Learning and building",heroTitle:"Learning with purpose,<br><em>building with code.</em>",heroText:"Computer Science student at Ghalib University in Herat, interested in Python programming, artificial intelligence, software development, and database management. I am developing my technical skills through practice and educational projects.",seeProjects:"View Projects",contactMe:"Contact Me",semester:"Third semester",mainFocus:"Main learning focus",siteLanguages:"Website languages",aboutTitle:"About Me",aboutIntro:"My academic path and technical interests",education:"Education",educationText:"Computer Science student at Ghalib University in Herat, third semester.",interests:"Areas of Interest",interestsText:"Python, artificial intelligence, web development, software development, and database management.",goal:"Goal",goalText:"To build a strong understanding of computer science and create useful software solutions.",profile:"Professional Profile",profileText:"I am Abdul Karim Rahmani, a Computer Science student at Ghalib University in Herat. I am interested in Python programming, artificial intelligence, and software development. I am currently strengthening my technical skills through structured learning, practical exercises, and educational projects, with the aim of turning ideas into useful solutions.",skillsTitle:"Skills & Tools",skillsIntro:"Areas I am currently studying and practicing",learning:"Learning & Practice",projectsTitle:"Projects",projectsIntro:"Practical work and projects in my learning journey",personalSite:"Personal Website",practice:"Learning & Practice",p1:"Personal Portfolio Website",p1d:"A personal website presenting my academic path, skills, and projects.",githubProfile:"GitHub Profile",p2:"AI Learning Project",p2d:"Practicing fundamental AI concepts and exploring related algorithms.",p3:"Telegram Bot",p3d:"Learning bot development and application interaction through APIs.",p4:"Database Management",p4d:"Practicing data storage, organization, and management concepts.",p5:"Face Recognition",p5d:"Educational exploration of image processing and face recognition concepts.",p6:"Logic Project",p6d:"Practicing logical thinking and problem-solving in programming.",p7:"Lesson Management & Organization System",p7d:"An idea for categorizing lessons, arranging a study plan, and tracking learning progress.",resumeTitle:"Professional Resume",resumeText:"My English resume is available to view and download.",downloadCV:"Download Resume PDF",contactTitle:"Get in Touch",contactIntro:"Use the links below to contact me or follow my work.",sendMessage:"Send a message",footer:"Passionate about learning and building"},
+ps:{dir:"rtl",name:"عبدالکریم رحماني",role:"د کمپیوټر ساینس محصل",navHome:"کور",navAbout:"زما په اړه",navSkills:"مهارتونه",navProjects:"پروژې",navResume:"سي وي",navContact:"اړیکه",eyebrow:"زده کړه او جوړونه",heroTitle:"په موخه زده کړه،<br><em>په کوډ جوړونه.</em>",heroText:"د هرات غالب پوهنتون د کمپیوټر ساینس محصل یم. د Python پروګرامنګ، مصنوعي ځیرکتیا، سافټویر پراختیا او ډیټابېس مدیریت سره علاقه لرم. خپلې تخنیکي وړتیاوې د تمرین او ښوونیزو پروژو له لارې پیاوړې کوم.",seeProjects:"پروژې وګورئ",contactMe:"اړیکه راسره",semester:"درېیم سمستر",mainFocus:"د زده کړې اصلي تمرکز",siteLanguages:"د وېبپاڼې ژبې",aboutTitle:"زما په اړه",aboutIntro:"زما زده کړې او تخنیکي علاقې",education:"زده کړې",educationText:"د هرات غالب پوهنتون د کمپیوټر ساینس محصل، درېیم سمستر.",interests:"د علاقې برخې",interestsText:"Python، مصنوعي ځیرکتیا، وېب پراختیا، سافټویر او ډیټابېس مدیریت.",goal:"موخه",goalText:"د کمپیوټر ساینس ژوره زده کړه او د ګټورو سافټویر حللارو جوړول.",profile:"مسلکي پېژندنه",profileText:"زه عبدالکریم رحماني یم، د هرات غالب پوهنتون د کمپیوټر ساینس محصل یم. د Python، مصنوعي ځیرکتیا او سافټویر پراختیا سره علاقه لرم. خپلې تخنیکي وړتیاوې د منظمې زده کړې، عملي تمرین او ښوونیزو پروژو له لارې پیاوړې کوم.",skillsTitle:"مهارتونه او وسایل",skillsIntro:"هغه برخې چې زده کوم او تمرین پرې کوم",learning:"د زده کړې او تمرین په حال کې",projectsTitle:"پروژې",projectsIntro:"زما د عملي کار او زده کړې بېلګې",personalSite:"شخصي وېبپاڼه",practice:"د زده کړې او تمرین په حال کې",p1:"شخصي پورټفولیو",p1d:"شخصي وېبپاڼه د زده کړو، مهارتونو او پروژو د ښودلو لپاره.",githubProfile:"GitHub پروفایل",p2:"د مصنوعي ځیرکتیا ښوونیزه پروژه",p2d:"د مصنوعي ځیرکتیا بنسټیز مفاهیم او اړوند الګوریتمونه تمرینول.",p3:"ټیلیګرام بوټ",p3d:"د بوټ جوړولو او د API له لارې د پروګرامونو اړیکه زده کول.",p4:"د ډیټابېس مدیریت",p4d:"د معلوماتو زېرمه، تنظیم او مدیریت تمرینول.",p5:"د څېرې پېژندنه",p5d:"د انځور پروسس او د څېرې پېژندنې مفاهیم زده کول.",p6:"د منطق پروژه",p6d:"په پروګرامنګ کې منطقي فکر او د ستونزو حل تمرینول.",p7:"د درسونو د مدیریت او تنظیم سیسټم",p7d:"د درسونو وېش، د زده کړې پلان او د پرمختګ څارلو مفکوره.",resumeTitle:"مسلکي سي وي",resumeText:"زما انګلیسي سي وي د کتلو او ښکته کولو لپاره چمتو دی.",downloadCV:"PDF سي وي ښکته کړئ",contactTitle:"اړیکه راسره ونیسئ",contactIntro:"د اړیکې او فعالیتونو د تعقیب لپاره لاندې لارې وکاروئ.",sendMessage:"پیغام راولېږئ",footer:"په مینه زده کړه او جوړونه"},
+tr:{dir:"ltr",name:"Abdul Karim Rahmani",role:"Bilgisayar Bilimleri Öğrencisi",navHome:"Ana Sayfa",navAbout:"Hakkımda",navSkills:"Beceriler",navProjects:"Projeler",navResume:"Özgeçmiş",navContact:"İletişim",eyebrow:"Öğreniyor ve geliştiriyorum",heroTitle:"Amaçla öğreniyor,<br><em>kodla üretiyorum.</em>",heroText:"Herat Ghalib Üniversitesi Bilgisayar Bilimleri öğrencisiyim. Python, yapay zekâ, yazılım geliştirme ve veritabanı yönetimiyle ilgileniyorum. Teknik becerilerimi uygulama ve eğitim projeleriyle geliştiriyorum.",seeProjects:"Projeleri Gör",contactMe:"İletişim",semester:"Üçüncü dönem",mainFocus:"Ana öğrenme odağı",siteLanguages:"Web sitesi dilleri",aboutTitle:"Hakkımda",aboutIntro:"Eğitimim ve teknik ilgi alanlarım",education:"Eğitim",educationText:"Herat Ghalib Üniversitesi Bilgisayar Bilimleri öğrencisi, üçüncü dönem.",interests:"İlgi Alanları",interestsText:"Python, yapay zekâ, web geliştirme, yazılım ve veritabanı yönetimi.",goal:"Hedef",goalText:"Bilgisayar bilimlerini derinlemesine öğrenmek ve yararlı yazılım çözümleri geliştirmek.",profile:"Profesyonel Profil",profileText:"Ben Abdul Karim Rahmani, Herat Ghalib Üniversitesi Bilgisayar Bilimleri öğrencisiyim. Python programlama, yapay zekâ ve yazılım geliştirmeyle ilgileniyorum. Teknik becerilerimi düzenli öğrenme, uygulamalı çalışmalar ve eğitim projeleriyle geliştiriyorum.",skillsTitle:"Beceriler ve Araçlar",skillsIntro:"Öğrendiğim ve üzerinde çalıştığım alanlar",learning:"Öğrenme ve Pratik",projectsTitle:"Projeler",projectsIntro:"Uygulamalı çalışmalarım ve öğrenme sürecim",personalSite:"Kişisel Web Sitesi",practice:"Öğrenme ve Pratik",p1:"Kişisel Portfolyo",p1d:"Eğitimimi, becerilerimi ve projelerimi tanıtan kişisel web sitesi.",githubProfile:"GitHub Profili",p2:"Yapay Zekâ Eğitim Projesi",p2d:"Temel yapay zekâ kavramlarını ve ilgili algoritmaları çalışma.",p3:"Telegram Botu",p3d:"Bot geliştirmeyi ve API üzerinden uygulama etkileşimini öğrenme.",p4:"Veritabanı Yönetimi",p4d:"Veri depolama, düzenleme ve yönetim kavramlarını uygulama.",p5:"Yüz Tanıma",p5d:"Görüntü işleme ve yüz tanıma kavramlarını eğitim amaçlı inceleme.",p6:"Mantık Projesi",p6d:"Programlamada mantıksal düşünme ve problem çözme pratiği.",p7:"Ders Yönetimi ve Düzenleme Sistemi",p7d:"Dersleri kategorilere ayırma, çalışma planı hazırlama ve ilerlemeyi izleme fikri.",resumeTitle:"Profesyonel Özgeçmiş",resumeText:"İngilizce özgeçmişim görüntüleme ve indirme için hazır.",downloadCV:"PDF Özgeçmişi İndir",contactTitle:"İletişime Geçin",contactIntro:"Benimle iletişim kurmak veya çalışmalarımı takip etmek için aşağıdaki bağlantıları kullanın.",sendMessage:"Mesaj gönder",footer:"Öğrenmeye ve üretmeye tutkuyla bağlı"},
+ar:{dir:"rtl",name:"عبد الكريم رحماني",role:"طالب علوم الحاسوب",navHome:"الرئيسية",navAbout:"من أنا",navSkills:"المهارات",navProjects:"المشاريع",navResume:"السيرة الذاتية",navContact:"التواصل",eyebrow:"أتعلم وأبني",heroTitle:"أتعلم بهدف،<br><em>وأبني بالبرمجة.</em>",heroText:"طالب علوم الحاسوب في جامعة غالب في هرات، مهتم ببرمجة Python والذكاء الاصطناعي وتطوير البرمجيات وإدارة قواعد البيانات. أعمل على تطوير مهاراتي من خلال التدريب والمشاريع التعليمية.",seeProjects:"عرض المشاريع",contactMe:"تواصل معي",semester:"الفصل الثالث",mainFocus:"مجال التعلم الأساسي",siteLanguages:"لغات الموقع",aboutTitle:"من أنا",aboutIntro:"مسيرتي التعليمية واهتماماتي التقنية",education:"التعليم",educationText:"طالب علوم الحاسوب في جامعة غالب في هرات، الفصل الثالث.",interests:"مجالات الاهتمام",interestsText:"Python والذكاء الاصطناعي وتطوير الويب والبرمجيات وإدارة قواعد البيانات.",goal:"الهدف",goalText:"تعلم علوم الحاسوب بعمق وبناء حلول برمجية مفيدة.",profile:"نبذة مهنية",profileText:"أنا عبد الكريم رحماني، طالب علوم الحاسوب في جامعة غالب في هرات. أهتم ببرمجة Python والذكاء الاصطناعي وتطوير البرمجيات. أعمل حالياً على تعزيز مهاراتي التقنية من خلال التعلم المنتظم والتدريبات العملية والمشاريع التعليمية.",skillsTitle:"المهارات والأدوات",skillsIntro:"المجالات التي أتعلمها وأتدرب عليها",learning:"قيد التعلم والتدريب",projectsTitle:"المشاريع",projectsIntro:"أعمال عملية من رحلتي التعليمية",personalSite:"موقع شخصي",practice:"قيد التعلم والتدريب",p1:"موقع ملف شخصي",p1d:"موقع شخصي لعرض المسار الدراسي والمهارات والمشاريع.",githubProfile:"ملف GitHub",p2:"مشروع تعليمي للذكاء الاصطناعي",p2d:"التدرب على مفاهيم الذكاء الاصطناعي الأساسية والخوارزميات المرتبطة بها.",p3:"بوت تيليجرام",p3d:"تعلم بناء البوتات وتفاعل التطبيقات عبر API.",p4:"إدارة قواعد البيانات",p4d:"التدرب على تخزين البيانات وتنظيمها وإدارتها.",p5:"التعرف على الوجوه",p5d:"استكشاف تعليمي لمعالجة الصور ومفاهيم التعرف على الوجوه.",p6:"مشروع المنطق",p6d:"التدرب على التفكير المنطقي وحل المشكلات في البرمجة.",p7:"نظام إدارة وتنظيم الدروس",p7d:"فكرة لتصنيف الدروس وإعداد خطة دراسية ومتابعة تقدم التعلم.",resumeTitle:"السيرة الذاتية المهنية",resumeText:"نسخة سيرتي الذاتية باللغة الإنجليزية متاحة للعرض والتنزيل.",downloadCV:"تنزيل السيرة الذاتية PDF",contactTitle:"تواصل معي",contactIntro:"استخدم الروابط التالية للتواصل أو متابعة أعمالي.",sendMessage:"إرسال رسالة",footer:"شغوف بالتعلم والبناء"}
 };
-
-document.addEventListener("DOMContentLoaded", () => {
-    const navLinks = document.querySelectorAll('.nav-link');
-    const views = document.querySelectorAll('.view');
-    const langSelect = document.getElementById('language');
-    const menuToggle = document.getElementById('menuToggle');
-    const nav = document.getElementById('mainNav');
-    const indicator = document.getElementById('pageIndicator');
-    const gotoButtons = document.querySelectorAll('[data-target]');
-    const order = ['home', 'about', 'skills', 'projects', 'contact'];
-
-    function switchPage(targetId) {
-        views.forEach(v => v.classList.toggle('active', v.id === targetId));
-        navLinks.forEach(l => l.classList.toggle('active', l.dataset.target === targetId));
-        const index = order.indexOf(targetId) + 1;
-        if(indicator) indicator.innerHTML = `0${index} <span class="line"></span> 05`;
-        if (nav.classList.contains('open')) nav.classList.remove('open');
-    }
-
-    navLinks.forEach(link => link.addEventListener('click', () => switchPage(link.dataset.target)));
-    gotoButtons.forEach(btn => btn.addEventListener('click', () => switchPage(btn.dataset.target)));
-    menuToggle.addEventListener('click', () => nav.classList.toggle('open'));
-
-    function setLanguage(langCode) {
-        const t = translations[langCode] || translations['fa'];
-        document.body.dir = t.dir;
-        document.documentElement.dir = t.dir;
-        document.querySelectorAll('[data-i18n]').forEach(el => {
-            const key = el.dataset.i18n;
-            if (t[key]) el.textContent = t[key];
-        });
-    }
-    
-    langSelect.addEventListener('change', (e) => setLanguage(e.target.value));
-    document.getElementById('year').textContent = new Date().getFullYear();
+document.addEventListener("DOMContentLoaded",()=>{
+ const select=document.getElementById("language"), menu=document.getElementById("mainNav"), toggle=document.getElementById("menuToggle");
+ const views=[...document.querySelectorAll(".view")];
+ const navLinks=[...document.querySelectorAll(".nav-link")];
+ const pageOrder=["home","about","skills","projects","resume","contact"];
+ const indicator=document.getElementById("pageIndicator");
+ function switchPage(id){
+   if(!pageOrder.includes(id)) return;
+   views.forEach(view=>view.classList.toggle("active",view.id===id));
+   navLinks.forEach(link=>link.classList.toggle("active",link.dataset.target===id));
+   const number=String(pageOrder.indexOf(id)+1).padStart(2,"0");
+   if(indicator) indicator.innerHTML=number+' <i></i> 06';
+   menu.classList.remove("open");
+   toggle.setAttribute("aria-expanded","false");
+   toggle.innerHTML='<i class="fa-solid fa-bars"></i>';
+ }
+ document.querySelectorAll("[data-target]").forEach(el=>el.addEventListener("click",e=>{e.preventDefault();switchPage(el.dataset.target)}));
+ document.querySelectorAll('a[href^="#"]').forEach(el=>{const id=el.getAttribute("href").slice(1);if(pageOrder.includes(id)&&!el.dataset.target){el.addEventListener("click",e=>{e.preventDefault();switchPage(id)});}});
+ function setLanguage(code){const t=translations[code]||translations.fa;document.documentElement.lang=code;document.documentElement.dir=t.dir;document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(t[k]!==undefined)el.innerHTML=t[k]});}
+ select.addEventListener("change",e=>setLanguage(e.target.value));
+ toggle.addEventListener("click",()=>{const open=menu.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));toggle.innerHTML=open?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>'});
+ document.getElementById("year").textContent=new Date().getFullYear();
 });
